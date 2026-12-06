@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nueva Zelanda: Cultura Maorí</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Encabezado y Navegación Principal -->
+    <header class="main-header">
+        <div class="logo" aria-label="Logo de Cultura Maorí">
+            <img src="imagenes/logo-koru.png" alt="Logotipo Koru Cultura Maorí">
+            <div class="logo-text">
+                <h1>NUEVA ZELANDA</h1>
+                <p>CULTURA MAORÍ</p>
+            </div>
+        </div>
+        
+        <nav class="nav-menu" aria-label="Menú principal">
+            <ul>
+                <li><a href="index.html" class="active" data-i18n="navInicio">INICIO</a></li>
+                <!-- Menú desplegable controlado por mouseover y mouseout en JS -->
+                <li class="dropdown">
+                    <a href="#explorar" class="dropdown-toggle" data-i18n="navCultura">CULTURA MAORÍ ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="haka.html" data-i18n="navHaka">HAKA KA MATE</a></li>
+                        <li><a href="moko.html" data-i18n="navMoko">MOKO KAUAE</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="lang-selector">
+            <button type="button" id="btn-es" aria-label="Cambiar idioma a Español" class="lang-btn active">ES</button>
+            <button type="button" id="btn-en" aria-label="Cambiar idioma a Inglés" class="lang-btn">EN</button>
+        </div>
+    </header>
+
+    <!-- Sección Principal (Héroe) -->
+    <main class="hero-section">
+        <div class="hero-content">
+            <!-- Mensaje personalizado dinámico según hora e idioma -->
+            <div id="dynamic-greeting" class="greeting-banner" role="status" aria-live="polite">
+                Kia ora — Bienvenido a explorar la cultura Maorí.
+            </div>
+
+            <p class="subtitle" data-i18n="heroSubtitle">TE AO MĀORI</p>
+            <h2 class="main-title" data-i18n="heroTitle">CULTURA MAORÍ</h2>
+            
+            <span class="divider" aria-hidden="true"></span>
+            
+            <p class="description" data-i18n="heroDesc">
+                Tradiciones ancestrales, símbolos sagrados y expresiones culturales 
+                que representan la identidad del pueblo Māori.
+            </p>
+            
+            <a href="#explorar" class="cta-button" aria-label="Ir a las tradiciones maoríes" data-i18n="heroCta">
+                DESCUBRE NUESTRA CULTURA &rarr;
+            </a>
+        </div>
+    </main>
+
+    <!-- Sección de Slider de Imágenes Dinámico -->
+    <section class="slider-section" aria-label="Galería visual de la cultura Maorí">
+        <div class="section-header">
+            <h3 data-i18n="galleryTitle">GALERÍA INTERACTIVA DE AOTEAROA</h3>
+            <p data-i18n="galleryDesc">Recorre visualmente el arte, la danza y los símbolos sagrados del pueblo Maorí.</p>
+        </div>
+
+        <div class="slider-container">
+            <div class="slide active">
+                <img src="imagenes/haka-dance.jpg" alt="Guerreros interpretando la danza tradicional Haka Ka Mate">
+                <div class="slide-caption" data-i18n="slide1">Kapa Haka: Fuerza, expresión facial Pūkana y unión ancestral.</div>
+            </div>
+            <div class="slide">
+                <img src="imagenes/ta-moko-proceso.jpg" alt="Proceso artístico tradicional del tatuaje sagrado Tā Moko">
+                <div class="slide-caption" data-i18n="slide2">Tā Moko: El arte sagrado que narra la genealogía e identidad.</div>
+            </div>
+            <div class="slide">
+                <img src="imagenes/simbologia_koru.jpg" alt="Símbolo Koru tallado representando nueva vida y armonía">
+                <div class="slide-caption" data-i18n="slide3">Koru: Símbolo del helecho desplegándose, renacimiento y crecimiento.</div>
+            </div>
+            <div class="slide">
+                <img src="imagenes/pounamu_jade.jpg" alt="Colgante tallado en piedra sagrada Pounamu o jade neozelandés">
+                <div class="slide-caption" data-i18n="slide4">Pounamu: Piedra sagrada de prestigio, protección y vínculo espiritual.</div>
+            </div>
+
+            <button type="button" id="prev-slide" class="slider-btn prev" aria-label="Imagen anterior">&#10094;</button>
+            <button type="button" id="next-slide" class="slider-btn next" aria-label="Imagen siguiente">&#10095;</button>
+        </div>
+    </section>
+
+    <!-- Sección de Subtemas (Grid de Tarjetas) -->
+    <section id="explorar" class="topics-section">
+        <div class="section-header">
+            <h3 data-i18n="topicsTitle">NUESTRAS TRADICIONES ANCESTRALES</h3>
+            <p data-i18n="topicsDesc">Explora dos de las expresiones culturales más representativas de la tradición Maorí: el Haka Ka Mate y el Tā Moko.</p>
+        </div>
+
+        <div class="grid-container">
+            <!-- Tarjeta 1: Haka -->
+            <article class="card">
+                <img src="imagenes/haka-kamate.jpg"
+                     alt="Representación del Haka Ka Mate, danza tradicional Maorí"
+                     class="card-image">
+
+                <h4 data-i18n="card1Title">Espíritu del Kapa Haka</h4>
+
+                <p data-i18n="card1Desc">
+                    Análisis histórico de la danza guerrera Ka Mate,
+                    sus movimientos corporales, gestos faciales (Pūkana)
+                    y cantos tradicionales.
+                </p>
+
+                <a href="haka.html" class="card-link" data-i18n="card1Link">
+                    Explorar Danzas &rarr;
+                </a>
+            </article>
+
+            <!-- Tarjeta 2: Tā Moko -->
+            <article class="card">
+                <img src="imagenes/moko_kauae.jpg"
+                     alt="Representación del Moko Kauae, tatuaje tradicional Maorí"
+                     class="card-image">
+
+                <h4 data-i18n="card2Title">Identidad Sagrada Tā Moko</h4>
+
+                <p data-i18n="card2Desc">
+                    Conoce el significado del Moko Kauae, su relación
+                    con la identidad, el linaje y el liderazgo de las
+                    mujeres Maoríes.
+                </p>
+
+                <a href="moko.html" class="card-link" data-i18n="card2Link">
+                    Conocer Tā Moko &rarr;
+                </a>
+            </article>
+        </div>
+    </section>
+
+    <!-- Pie de Página Semántico (Corrección Fase 3) -->
+    <footer class="main-footer">
+        <p data-i18n="footerText">© 2026 Nueva Zelanda: Cultura Maorí | Proyecto Programación Web - UNAD (Jonathan García Cruz)</p>
+        <nav aria-label="Navegación del pie de página">
+            <a href="index.html" data-i18n="footerInicio">Inicio</a> |
+            <a href="haka.html" data-i18n="footerHaka">Haka Ka Mate</a> |
+            <a href="moko.html" data-i18n="footerMoko">Moko Kauae</a>
+        </nav>
+    </footer>
+
+    <!-- Vinculación al archivo JavaScript externo -->
+    <script src="js/script.js"></script>
+</body>
+</html>

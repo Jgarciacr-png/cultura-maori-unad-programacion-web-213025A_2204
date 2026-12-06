@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haka Ka Mate - Cultura Maorí</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Encabezado y Navegación Principal -->
+    <header class="main-header">
+        <div class="logo" aria-label="Logo de Cultura Maorí">
+            <img src="imagenes/logo-koru.png" alt="Logotipo Koru Cultura Maorí">
+            <div class="logo-text">
+                <h1>NUEVA ZELANDA</h1>
+                <p>CULTURA MAORÍ</p>
+            </div>
+        </div>
+
+        <nav class="nav-menu" aria-label="Menú principal">
+            <ul>
+                <li><a href="index.html" data-i18n="navInicio">INICIO</a></li>
+                <li class="dropdown">
+                    <a href="index.html#explorar" class="dropdown-toggle active" data-i18n="navCultura">CULTURA MAORÍ ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="haka.html" class="active" data-i18n="navHaka">HAKA KA MATE</a></li>
+                        <li><a href="moko.html" data-i18n="navMoko">MOKO KAUAE</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="lang-selector">
+            <button type="button" id="btn-es" aria-label="Cambiar idioma a Español" class="lang-btn active">ES</button>
+            <button type="button" id="btn-en" aria-label="Cambiar idioma a Inglés" class="lang-btn">EN</button>
+        </div>
+    </header>
+
+    <!-- Contenido Especializado del Subtema -->
+    <main class="subpage-container">
+
+        <!-- Encabezado de la página -->
+        <section class="subpage-intro">
+            <h2 data-i18n="hakaTitle">El Haka Ka Mate</h2>
+            <p class="accent-text" data-i18n="hakaSubtitle">Danzas de Fuerza y Expresión de Identidad</p>
+            <span class="divider" aria-hidden="true"></span>
+        </section>
+
+        <!-- Bloque 1: Historia y All Blacks -->
+        <section class="content-block">
+            <div class="block-text">
+                <h3 data-i18n="hakaHistoryTitle">Significado Histórico y Globalización</h3>
+                <p data-i18n="hakaHistoryP1">
+                    El Haka Ka Mate es la emblemática danza guerrera maorí, compuesta originalmente por el jefe Te Rauparaha de la tribu Ngāti Toa. Más allá de un desafío de guerra, representa la celebración de la vida sobre la muerte, canalizada a través de intensos movimientos corporales, pisadas fuertes rítmicas y la icónica expresión facial Pūkana (ojos abiertos exageradamente y lengua afuera) para intimidar y demostrar energía vital (Mana).
+                </p>
+                <p data-i18n="hakaHistoryP2">
+                    En la actualidad, esta tradición se ha globalizado masivamente gracias a las interpretaciones previas a los partidos del equipo nacional de rugby de Nueva Zelanda, los All Blacks, convirtiéndose en un símbolo de orgullo nacional respetado mundialmente.
+                </p>
+            </div>
+            <div class="block-media">
+                <div class="media-placeholder">
+                    <img src="imagenes/haka-dance.jpg" alt="Guerreros Maoríes ejecutando la danza ritual Ka Mate con la expresión facial Pūkana">
+                </div>
+            </div>
+        </section>
+
+        <!-- Bloques 2 y 3: Poi, Instrumentos y Waiata -->
+        <section class="multimedia-grid">
+
+            <!-- Subapartado: Poi e Instrumentos -->
+            <article class="sub-card">
+                <h3 data-i18n="hakaPoiTitle">Poi e Instrumentos Tradicionales</h3>
+                <p data-i18n="hakaPoiDesc">
+                    El arte escénico maorí también incluye la delicadeza rítmica. Las mujeres ejecutan danzas con las bolas Poi (esferas de cuerda ligera que giran rítmicamente golpeando los brazos), acompañadas por los acordes místicos del Taonga Pūoro, instrumentos de viento tradicionales tallados a mano en madera y huesos de aves.
+                </p>
+                <div class="audio-player">
+                    <label for="audio-poi" data-i18n="hakaPoiAudioLabel">Escuchar demostración rítmica:</label>
+                    <audio id="audio-poi" controls preload="metadata" src="audio/poi-rhythm.mp3">
+                        Tu navegador no soporta la reproducción de audio nativo.
+                    </audio>
+                </div>
+            </article>
+
+            <!-- Subapartado: Waiata -->
+            <article class="sub-card">
+                <h3 data-i18n="hakaWaiataTitle">Waiata (Cantos Corales)</h3>
+                <p data-i18n="hakaWaiataDesc">
+                    Los Waiata son cantos polifónicos tradicionales esenciales para complementar el Kapa Haka. Actúan como narrativas musicales colectivas utilizadas para expresar amor, preservar mitos históricos, documentar linajes genealógicos o brindar una bienvenida solemne y sagrada (Pōwhiri) a los visitantes de la comunidad.
+                </p>
+                <div class="audio-player">
+                    <label for="audio-waiata" data-i18n="hakaWaiataAudioLabel">Escuchar canto coral tradicional:</label>
+                    <audio id="audio-waiata" controls preload="metadata" src="audio/waiata-canto.mp3">
+                        Tu navegador no soporta la reproducción de audio nativo.
+                    </audio>
+                </div>
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- Pie de Página Semántico -->
+    <footer class="main-footer">
+        <p data-i18n="footerText">© 2026 Nueva Zelanda: Cultura Maorí | Proyecto Programación Web - UNAD (Jonathan García Cruz)</p>
+    </footer>
+
+    <!-- Vinculación al archivo JavaScript externo -->
+    <script src="js/script.js"></script>
+</body>
+</html>

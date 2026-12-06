@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moko Kauae - Cultura Maorí</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Encabezado y navegación -->
+    <header class="main-header">
+
+        <div class="logo" aria-label="Logo de Cultura Maorí">
+            <img src="imagenes/logo-koru.png" alt="Logotipo Koru Cultura Maorí">
+            <div class="logo-text">
+                <h1>NUEVA ZELANDA</h1>
+                <p>CULTURA MAORÍ</p>
+            </div>
+        </div>
+
+        <nav class="nav-menu" aria-label="Menú principal">
+            <ul>
+                <li><a href="index.html" data-i18n="navInicio">INICIO</a></li>
+                <li class="dropdown">
+                    <a href="index.html#explorar" class="dropdown-toggle active" data-i18n="navCultura">CULTURA MAORÍ ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="haka.html" data-i18n="navHaka">HAKA KA MATE</a></li>
+                        <li><a href="moko.html" class="active" data-i18n="navMoko">MOKO KAUAE</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="lang-selector">
+            <button type="button" id="btn-es" aria-label="Cambiar idioma a Español" class="lang-btn active">ES</button>
+            <button type="button" id="btn-en" aria-label="Cambiar idioma a Inglés" class="lang-btn">EN</button>
+        </div>
+
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="subpage-container">
+
+        <!-- Introducción -->
+        <section class="subpage-intro">
+            <h2 data-i18n="mokoTitle">Moko Kauae</h2>
+            <p class="accent-text" data-i18n="mokoSubtitle">Identidad, linaje y expresión cultural</p>
+            <span class="divider" aria-hidden="true"></span>
+        </section>
+
+        <!-- Bloque principal -->
+        <section class="content-block">
+
+            <div class="block-text">
+                <h3 data-i18n="mokoMeaningTitle">El significado del Moko Kauae</h3>
+                <p data-i18n="mokoMeaningP1">
+                    El Moko Kauae es una expresión tradicional del Tā Moko asociada con las mujeres Maoríes. Su significado está relacionado con la identidad, el linaje, la historia familiar y la pertenencia cultural.
+                </p>
+                <p data-i18n="mokoMeaningP2">
+                    Los diseños del Moko pueden representar diferentes aspectos de la historia y genealogía de una persona. Por esta razón, no se trata únicamente de una decoración corporal, sino de una forma de expresar identidad y conexión con la comunidad.
+                </p>
+            </div>
+
+            <div class="block-media">
+                <img src="imagenes/moko_kauae.jpg" alt="Mujer Maorí con Moko Kauae tradicional">
+            </div>
+
+        </section>
+
+        <!-- Galería complementaria del Moko Kauae -->
+        <section class="multimedia-grid">
+
+            <!-- Tarjeta 1 -->
+            <article class="sub-card">
+                <img src="imagenes/moko-detalle.jpg" alt="Detalle de un Moko Kauae tradicional">
+                <h3 data-i18n="mokoDetailTitle">Detalle del Moko</h3>
+                <p data-i18n="mokoDetailDesc">
+                    Los diseños del Moko Kauae pueden representar elementos relacionados con la historia personal, el linaje familiar y la identidad de cada mujer.
+                </p>
+            </article>
+
+            <!-- Tarjeta 2 -->
+            <article class="sub-card">
+                <img src="imagenes/ta-moko-proceso.jpg" alt="Proceso tradicional relacionado con el Tā Moko">
+                <h3 data-i18n="mokoProcessTitle">Proceso Tā Moko</h3>
+                <p data-i18n="mokoProcessDesc">
+                    El Tā Moko forma parte de una tradición cultural relacionada con la identidad y la transmisión de conocimientos entre generaciones.
+                </p>
+            </article>
+
+            <!-- Tarjeta 3 -->
+            <article class="sub-card">
+                <img src="imagenes/moko-identidad.jpg" alt="Mujer Māori representando identidad y cultura">
+                <h3 data-i18n="mokoIdentityTitle">Identidad y cultura</h3>
+                <p data-i18n="mokoIdentityDesc">
+                    El Moko Kauae puede expresar identidad cultural, conexión con los antepasados, la comunidad y las tradiciones Māori.
+                </p>
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- Pie de Página Semántico -->
+    <footer class="main-footer">
+        <p data-i18n="footerText">© 2026 Nueva Zelanda: Cultura Maorí | Proyecto Programación Web - UNAD (Jonathan García Cruz)</p>
+    </footer>
+
+    <!-- Vinculación al archivo JavaScript externo -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
